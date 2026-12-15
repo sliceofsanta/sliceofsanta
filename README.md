@@ -1,18 +1,40 @@
-![Hi, I’m Santa. A pixel-art cabin glows under a starry mountain sky.](./night.svg)
+![Hi, I’m Santa. A little cabin glows under a starry mountain sky.](./night.svg)
 
-I write software and occasionally spend an entire evening automating a five-minute task. The second time is magic.
+I still take wish lists. These days they usually start with *“Can I share my screen?”*
 
-<details>
-<summary>🎁 Unwrap a little Git trick</summary>
+My favourite part is when someone says, *“Ignore this bit, I have to do it manually.”*<br>
+That’s the bit I want to automate.
 
-### Find a line that disappeared
+### Got a minute to review my code?
 
-Remember a bit of code that used to be there? Try this from the repo root.
+One of the elves wants to remove the duplicate line marked with a `-`. What’s your call?
 
-```sh
-git log -p -S'phrase you remember'
+```diff
+  const list = makeList()
+  check(list)
+- check(list)
+  deliverGifts(list)
 ```
 
-Git shows the patches where the number of occurrences of that phrase changed in a file. It’s a handy way to find the commit that removed it, even if you forgot the filename.
+<details>
+<summary>🟢 <strong>Approve</strong> · Once is enough</summary>
+
+![Three furious carol singers in the snow.](./choir.svg)
+
+**The tests passed. The carollers are furious.**
+
+Santa’s supposed to check the list **twice**. In your defence, the requirements were buried in the sheet music.
+
+</details>
+
+<details>
+<summary>💬 <strong>Request changes</strong> · Keep both checks</summary>
+
+![Santa with a stack of presents and two green check marks.](./nice.svg)
+
+**Good catch. Santa always checks the list twice.**
+
+I just checked. You’re on the nice list.<br>
+I just checked. You’re on the nice list.
 
 </details>
